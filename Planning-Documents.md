@@ -1,0 +1,1 @@
+Some documents relating to the implementation of Music Typing.
